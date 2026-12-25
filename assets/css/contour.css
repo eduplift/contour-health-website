@@ -383,3 +383,4 @@ article.post-body strong,article.legal-body strong{color:var(--ink)}
 
 @media (max-width:820px){.meta-hero .deco,.page-hero .deco{display:none}}
 @media (max-width:820px){.founder .art{display:none}}
+.post-hero .back{display:table;margin-bottom:18px}
