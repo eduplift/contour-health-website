@@ -14,7 +14,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Contour Health — Functional Performance Health, Made Personal</title>
 <meta name="description" content="A private, expert-led practice built around small, personal panels. Functional, traditional, and longevity medicine — thoughtfully tailored to how you want to live." />
-<meta name="theme-color" content="#F5F2EC" />
+<meta name="theme-color" content="#FAEDD5" />
 <link rel="canonical" href="https://contour.health/" />
 <link rel="icon" type="image/png" href="favicon.png" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -70,478 +70,189 @@
   ]
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-<style>
-  :root {
-    --paper:      #F5F2EC;
-    --paper-2:    #EFE9DF;
-    --card:       #FFFFFF;
-    --ink:        #2A2724;
-    --ink-soft:   #5F584F;
-    --ink-mute:   #8C847A;
-    --peach:      #FF9B88;
-    --peach-deep: #FF5A8A;
-    --coral:      #FF4F70;
-    --citron:     #2FD4C4;
-    --line:       #E3DCCF;
-    --radius:     22px;
-    --radius-lg:  34px;
-    --maxw:       1120px;
-  }
-
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-
-  html { scroll-behavior: smooth; }
-
-  body {
-    font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    color: var(--ink);
-    background-color: var(--paper);
-    background-image:
-      radial-gradient(circle at 18% 12%, rgba(255,155,136,0.18), transparent 30%),
-      radial-gradient(circle at 85% 6%, rgba(47,212,196,0.12), transparent 26%),
-      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
-    
-    
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 28px; }
-
-  h1, h2, h3 { line-height: 1.12; font-weight: 600; letter-spacing: -0.01em; }
-
-  .eyebrow {
-    font-size: 0.74rem;
-    text-transform: uppercase;
-    letter-spacing: 0.22em;
-    font-weight: 600;
-    color: var(--peach-deep);
-  }
-
-  a { color: inherit; }
-
-  /* ---------- Nav ---------- */
-  header {
-    position: sticky; top: 0; z-index: 50;
-    background: rgba(245,242,236,0.82);
-    backdrop-filter: blur(10px);
-    border-bottom: 1px solid var(--line);
-  }
-  nav { display: flex; align-items: center; justify-content: space-between; height: 72px; }
-  .brand { display: flex; align-items: center; gap: 12px; font-weight: 600; font-size: 1.18rem; letter-spacing: 0.02em; }
-  .brand .mark {
-    width: 30px; height: 30px; border-radius: 50%;
-    background: var(--peach);
-    position: relative; flex: none;
-    box-shadow: inset 0 0 0 5px var(--coral);
-  }
-  .brand .mark::after {
-    content:""; position:absolute; right:-4px; top:6px;
-    width: 14px; height: 14px; border-radius: 50%; background: var(--citron);
-  }
-  .nav-links { display: flex; gap: 30px; align-items: center; }
-  .nav-links a { font-size: 0.93rem; color: var(--ink-soft); text-decoration: none; transition: color .2s; }
-  .nav-links a:hover { color: var(--ink); }
-
-  .btn {
-    display: inline-block;
-    background: var(--coral); color: #fff;
-    padding: 13px 26px; border-radius: 999px;
-    font-weight: 600; font-size: 0.95rem;
-    text-decoration: none; border: none; cursor: pointer;
-    transition: transform .15s ease, background .2s ease;
-    box-shadow: 0 8px 20px -8px rgba(255,79,112,0.55);
-  }
-  .btn:hover { background: var(--peach-deep); transform: translateY(-1px); }
-  .btn.ghost {
-    background: transparent; color: var(--ink);
-    box-shadow: none; border: 1.5px solid var(--ink);
-  }
-  .btn.ghost:hover { background: var(--ink); color: var(--paper); }
-  .nav-links .btn { color:#fff; }
-  .nav-toggle { display:none; background:var(--card); border:1px solid var(--line); border-radius:12px; width:44px; height:44px; cursor:pointer; padding:0 11px; flex-direction:column; justify-content:center; gap:5px; align-items:stretch; }
-  .nav-toggle span { display:block; height:2px; background:var(--ink); border-radius:2px; transition:transform .25s ease, opacity .2s ease; }
-  .nav-toggle.open span:nth-child(1){ transform:translateY(7px) rotate(45deg); }
-  .nav-toggle.open span:nth-child(2){ opacity:0; }
-  .nav-toggle.open span:nth-child(3){ transform:translateY(-7px) rotate(-45deg); }
-
-  /* ---------- Hero ---------- */
-  .hero { position: relative; overflow: hidden; padding: 96px 0 104px; }
-  .hero-shapes { position: absolute; inset: 0; pointer-events: none; }
-  .arc {
-    position: absolute; left: -130px; top: 40px;
-    width: 460px; height: 460px; border-radius: 50%;
-  }
-  .arc.a1 { background: var(--peach); opacity: 0.55; }
-  .arc.a2 { width: 330px; height: 330px; left: -60px; top: 105px; background: var(--peach-deep); opacity: 0.45; }
-  .arc.a3 { width: 190px; height: 190px; left: 70px; top: 175px; background: var(--coral); opacity: 0.55; }
-  .dot-citron { position: absolute; left: 205px; top: 205px; width: 120px; height: 120px; border-radius: 50%; background: var(--citron); opacity: 0.9; mix-blend-mode: multiply; }
-  /* pillars */
-  .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-  .pillar {
-    background: var(--card); border-radius: var(--radius);
-    padding: 34px 30px; border: 1px solid var(--line);
-    transition: transform .2s ease, box-shadow .2s ease;
-  }
-  .hero-inner { position: relative; z-index: 2; max-width: 680px; margin-left: auto; }
-  .hero h1 { font-size: clamp(2.5rem, 5.4vw, 4rem); font-weight: 600; margin: 18px 0 22px; }
-  .hero h1 em { font-style: normal; color: var(--peach-deep); }
-  .hero p.lead { font-size: 1.22rem; color: var(--ink-soft); max-width: 560px; margin-bottom: 32px; }
-  .hero-cta { display: flex; gap: 14px; flex-wrap: wrap; }
-
-  /* ---------- Sections ---------- */
-  section.block { padding: 92px 0; }
-  .section-head { max-width: 640px; margin-bottom: 52px; }
-  .section-head h2 { font-size: clamp(1.9rem, 3.6vw, 2.7rem); margin: 14px 0 16px; }
-  .section-head p { font-size: 1.1rem; color: var(--ink-soft); }
-
-  .alt { background: var(--paper-2); }
-
-  .pillar:hover { transform: translateY(-4px); box-shadow: 0 18px 36px -22px rgba(42,39,36,0.35); }
-  .pillar .ico { width: 46px; height: 46px; border-radius: 14px; margin-bottom: 18px; display:flex; align-items:center; justify-content:center; }
-  .pillar:nth-child(1) .ico { background: rgba(246,182,166,0.5); }
-  .pillar:nth-child(2) .ico { background: rgba(228,230,37,0.45); }
-  .pillar:nth-child(3) .ico { background: rgba(242,107,78,0.30); }
-  .pillar .ico span { width: 16px; height: 16px; border-radius: 50%; }
-  .pillar:nth-child(1) .ico span { background: var(--peach-deep); }
-  .pillar:nth-child(2) .ico span { background: #b8b800; }
-  .pillar:nth-child(3) .ico span { background: var(--coral); }
-  .pillar h3 { font-size: 1.22rem; margin-bottom: 10px; }
-  .pillar p { color: var(--ink-soft); font-size: 0.98rem; }
-
-  .quote {
-    margin-top: 56px; text-align: center;
-    font-size: clamp(1.3rem, 2.6vw, 1.8rem); font-weight: 500;
-    color: var(--ink); max-width: 840px; margin-left:auto; margin-right:auto;
-    line-height: 1.4;
-  }
-  .quote span { color: var(--peach-deep); }
-
-  /* membership */
-  .member-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: start; }
-  .member-card {
-    background: var(--card); border: 1px solid var(--line);
-    border-radius: var(--radius-lg); padding: 40px;
-  }
-  .member-card .tag { display:inline-block; background: rgba(228,230,37,0.4); color:#6f7000; font-weight:600; font-size:1.05rem; padding:10px 22px; border-radius:999px; letter-spacing:0.05em; margin-bottom: 18px; }
-  .member-card h3 { font-size: 1.5rem; margin-bottom: 14px; }
-  .member-card p { color: var(--ink-soft); margin-bottom: 22px; }
-
-  .svc-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 30px; }
-  .svc-cols ul { list-style: none; }
-  .svc-cols li { font-size: 0.9rem; color: var(--ink-soft); padding: 7px 0 7px 24px; position: relative; border-bottom: 1px solid var(--line); }
-  .svc-cols li::before { content:""; position:absolute; left:0; top:14px; width:9px; height:9px; border-radius:50%; background: var(--peach); }
-  .note { margin-top: 22px; font-size:0.9rem; color: var(--ink-mute); }
-  .note strong { color: var(--ink); }
-
-  /* team */
-  .team { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
-  .member {
-    background: var(--card); border:1px solid var(--line); border-radius: var(--radius);
-    overflow: hidden; transition: transform .2s ease, box-shadow .2s ease;
-  }
-  .member:hover { transform: translateY(-4px); box-shadow: 0 18px 36px -22px rgba(42,39,36,0.35); }
-  .member .photo { aspect-ratio: 1/1; background: var(--paper-2); display:flex; align-items:center; justify-content:center; position:relative; overflow:hidden; }
-  .member .photo .ph-arc { position:absolute; width:170px; height:170px; border-radius:50%; background: var(--peach); opacity:0.5; bottom:-50px; right:-40px; }
-  .member .photo img { width:100%; height:100%; object-fit: cover; position: relative; z-index:1; }
-  .member .photo .initials { font-size: 2.4rem; font-weight: 600; color: var(--peach-deep); position: relative; z-index:1; }
-  .member .body { padding: 24px 26px 30px; }
-  .member .role-eyebrow { font-size:0.7rem; text-transform:uppercase; letter-spacing:0.18em; color: var(--ink-mute); font-weight:600; }
-  .member h3 { font-size: 1.3rem; margin: 8px 0 4px; }
-  .member .role { color: var(--peach-deep); font-weight:500; font-size:0.95rem; margin-bottom: 14px; }
-  .member p { font-size: 0.92rem; color: var(--ink-soft); }
-
-  /* blog */
-  .posts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-  .post {
-    background: var(--card); border:1px solid var(--line); border-radius: var(--radius);
-    padding: 28px 26px; text-decoration:none; display:flex; flex-direction:column;
-    transition: transform .2s ease, box-shadow .2s ease;
-  }
-  .post:hover { transform: translateY(-4px); box-shadow: 0 18px 36px -22px rgba(42,39,36,0.35); }
-  .post .cat { font-size:0.72rem; text-transform:uppercase; letter-spacing:0.16em; font-weight:600; color: var(--peach-deep); margin-bottom: 12px; }
-  .post h3 { font-size: 1.15rem; margin-bottom: 10px; }
-  .post p { font-size:0.92rem; color: var(--ink-soft); margin-bottom: 16px; flex:1; }
-  .post .more { font-weight:600; font-size:0.9rem; color: var(--ink); }
-
-  /* Coverage map */
-  .map-legend { display:flex; flex-wrap:wrap; gap:14px 26px; justify-content:center; margin:0 0 26px; font-size:0.92rem; color:var(--ink-soft); }
-  .map-legend .item { display:flex; align-items:center; gap:8px; }
-  .map-legend .sw { width:15px; height:15px; border-radius:4px; display:inline-block; }
-  .map-legend .star { color:var(--coral); font-size:17px; line-height:1; }
-  .map-wrap { max-width:880px; margin:0 auto; }
-  .coverage-grid { display:grid; grid-template-columns:minmax(0,1fr) 300px; gap:32px; align-items:center; max-width:var(--maxw); margin:0 auto; }
-  .coverage-grid .map-wrap { max-width:none; margin:0; }
-  .loc-list { list-style:none; margin:0; padding:0; display:grid; gap:14px; }
-  .loc-list li { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:16px 18px 16px 44px; position:relative; }
-  .loc-list li::before { content:"\2605"; position:absolute; left:16px; top:15px; color:#E85A7A; font-size:1.05rem; }
-  .loc-list h3 { margin:0 0 4px; font-size:1.05rem; font-weight:600; color:var(--ink); }
-  .loc-list address { font-style:normal; color:var(--ink-soft); font-size:.95rem; line-height:1.45; }
-  .loc-list li.loc-foot { background:none; border:0; border-radius:0; padding:0 2px; color:var(--ink-mute); font-size:.88rem; }
-  .loc-list li.loc-foot::before { content:none; }
-  .loc-list .loc-note { color:var(--ink-mute); font-size:.85rem; font-style:italic; }
-  @media (max-width:860px) { .coverage-grid { grid-template-columns:1fr; gap:22px; } .loc-list { max-width:520px; margin:0 auto; width:100%; } }
-  .map-wrap svg { width:100%; height:auto; display:block; }
-  .coverage-statement { text-align:center; font-size:clamp(1.3rem,2.7vw,1.75rem); font-weight:600; color:var(--ink); max-width:780px; margin:30px auto 8px; letter-spacing:-0.01em; }
-  .coverage-sub { text-align:center; color:var(--ink-soft); font-size:1.02rem; margin:0 auto; }
-
-  /* CTA */
-  .cta-block { position: relative; overflow: hidden; background: var(--ink); color: var(--paper); border-radius: var(--radius-lg); padding: 72px 56px; text-align:center; }
-  .cta-block .c-arc { position:absolute; border-radius:50%; }
-  .cta-block .c1 { width:300px; height:300px; background: var(--peach-deep); opacity:0.35; left:-90px; bottom:-120px; }
-  .cta-block .c2 { width:180px; height:180px; background: var(--citron); opacity:0.5; right:-40px; top:-60px; mix-blend-mode: screen; }
-  .cta-block h2 { font-size: clamp(1.9rem, 3.8vw, 2.7rem); margin-bottom: 16px; position:relative; z-index:1; }
-  .cta-block p { color: rgba(245,242,236,0.78); max-width: 540px; margin: 0 auto 30px; font-size:1.08rem; position:relative; z-index:1; }
-  .cta-block .btn { position:relative; z-index:1; }
-  .cta-block .form-card { position:relative; z-index:1; background:#fff; border-radius:var(--radius); padding:26px 22px 16px; max-width:560px; margin:0 auto; text-align:left; }
-
-  /* footer */
-  footer { padding: 56px 0 48px; border-top: 1px solid var(--line); margin-top: 92px; }
-  footer .f-inner { display:flex; justify-content: space-between; flex-wrap: wrap; gap: 20px; align-items:center; }
-  footer .brand { font-size: 1.05rem; }
-  footer .legal { font-size: 0.82rem; color: var(--ink-mute); max-width: 520px; }
-  footer .legal a { color: inherit; text-decoration: underline; }
-
-  @media (max-width: 880px) {
-    .nav-toggle { display:inline-flex; }
-    .nav-links { display:flex; position:absolute; top:72px; left:0; right:0; flex-direction:column; align-items:stretch; gap:0; background:rgba(245,242,236,0.98); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); padding:8px 28px 20px; transform:translateY(-12px); opacity:0; pointer-events:none; transition:opacity .22s ease, transform .22s ease; box-shadow:0 20px 32px -24px rgba(42,39,36,0.45); }
-    .nav-links.open { transform:none; opacity:1; pointer-events:auto; }
-    .nav-links a { padding:14px 2px; font-size:1.05rem; color:var(--ink); border-bottom:1px solid var(--line); }
-    .nav-links a.btn { margin-top:16px; text-align:center; border-bottom:none; color:#fff; }
-    .pillars, .team, .posts { grid-template-columns: 1fr; }
-    .member-grid, .svc-cols { grid-template-columns: 1fr; }
-    .hero { padding: 64px 0 72px; }
-    .cta-block { padding: 56px 28px; }
-  }
-  /* --- scroll reveals + floating hero --- */
-  @keyframes ctrFloatA {0%{transform:translate(0,0) scale(1)}50%{transform:translate(30px,-34px) scale(1.06)}100%{transform:translate(0,0) scale(1)}}
-  @keyframes ctrFloatB {0%{transform:translate(0,0) scale(1)}50%{transform:translate(-34px,28px) scale(1.07)}100%{transform:translate(0,0) scale(1)}}
-  @keyframes ctrBreathe {0%{transform:translate(0,0) scale(1)}50%{transform:translate(18px,16px) scale(1.12)}100%{transform:translate(0,0) scale(1)}}
-  .hero .arc.a1{animation:ctrFloatA 15s ease-in-out infinite}
-  .hero .arc.a2{animation:ctrFloatB 18s ease-in-out infinite}
-  .hero .arc.a3{animation:ctrFloatA 12s ease-in-out infinite reverse}
-  .hero .dot-citron{animation:ctrBreathe 14s ease-in-out infinite}
-  .ctr-reveal{opacity:0;transform:translateY(20px);transition:opacity .7s cubic-bezier(.2,.6,.2,1),transform .7s cubic-bezier(.2,.6,.2,1)}
-  .ctr-reveal.ctr-in{opacity:1;transform:none}
-  @media (prefers-reduced-motion: reduce){.hero .arc.a1,.hero .arc.a2,.hero .arc.a3,.hero .dot-citron{animation:none!important}.ctr-reveal{opacity:1!important;transform:none!important;transition:none!important}}
-</style>
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Contour Health — Functional Performance Health, Made Personal" />
+<meta property="og:description" content="A private, expert-led practice built around small, personal panels. Functional, traditional, and longevity medicine — thoughtfully tailored to how you want to live." />
+<meta property="og:url" content="https://contour.health/" />
+<meta property="og:image" content="https://contour.health/dr-obryan.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preload" href="assets/fonts/made-okine-sans-regular.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/zt-nature-regular.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/fonts/made-okine-sans-regular.css" />
+<link rel="stylesheet" href="assets/fonts/made-okine-sans-medium.css" />
+<link rel="stylesheet" href="assets/fonts/zt-nature-regular.css" />
+<link rel="stylesheet" href="assets/css/contour.css" />
 </head>
-<body>
 
-<header>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="ch-header">
   <div class="wrap">
-    <nav>
-      <div class="brand"><span class="mark"></span> Contour Health</div>
-      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
-      <div class="nav-links">
+    <nav class="ch-nav" aria-label="Main">
+      <a class="ch-brand" href="index.html"><img src="assets/logos/contour-logo.png" alt="Contour Health" width="173" height="30" /></a>
+      <button class="ch-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="ch-links"><span></span><span></span><span></span></button>
+      <div class="ch-links" id="ch-links">
         <a href="#philosophy">Philosophy</a>
         <a href="#membership">Membership</a>
         <a href="pricing.html">Pricing</a>
         <a href="metabolic.html">Metabolic</a>
         <a href="care-team.html">Care Team</a>
-        <a href="#blog">Journal</a>
+        <a href="faq.html">FAQ</a>
+        <a href="blog/index.html">Blog</a>
         <a href="https://us.fullscript.com/s/eobryan/shop" target="_blank" rel="noopener">Shop</a>
-        <a class="btn" href="https://book.contour.health/booking-page">I'm Interested</a>
+        <a class="btn warm" href="https://book.contour.health/booking-page">I'm Interested</a>
       </div>
     </nav>
   </div>
 </header>
 
-<!-- HERO -->
+<main id="main">
 <section class="hero">
-  <div class="hero-shapes">
-    <div class="arc a1"></div>
-    <div class="arc a2"></div>
-    <div class="dot-citron"></div>
-    <div class="arc a3"></div>
-  </div>
-  <div class="wrap">
-    <div class="hero-inner">
-      <span class="eyebrow">Functional Medicine · Accessible · Personal · Precise</span>
-      <h1>Medicine built <em>around you</em> — not around a protocol.</h1>
-      <p class="lead">A private, expert-led practice kept intentionally small, so your clinician has the time to truly know you. Functional, traditional, and longevity medicine, woven into one plan that fits your life.</p>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Contour Health</span>
+      <h1>We’re reshaping healthcare so it’s built around you.</h1>
+      <p class="lead">We believe the best medicine comes from a clinician who has the time to get to know you, the expertise to see the bigger picture, and the freedom to put your health first. That’s why, at Contour Health we keep our practice intentionally small. When you’re a patient here, it feels like having your own Chief Medical Officer, someone as invested in your long-term health as you are.</p>
       <div class="hero-cta">
-        <a class="btn" href="https://book.contour.health/booking-page">Get Started</a>
+        <a class="btn warm" href="https://book.contour.health/booking-page">Get Started</a>
         <a class="btn ghost" href="#philosophy">How We Practice</a>
       </div>
     </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="orb"><picture><source type="image/webp" srcset="assets/images/art/cell-orbit.webp" /><img src="assets/images/art/cell-orbit.jpg" alt="Abstract cell artwork" width="1100" height="1100" fetchpriority="high" decoding="async" /></picture></div>
+      <div class="photo"><picture><source type="image/webp" srcset="assets/images/people/woman-seaside.webp" /><img src="assets/images/people/woman-seaside.jpg" alt="Smiling woman with silver curls by the sea" width="1155" height="1732" fetchpriority="high" decoding="async" /></picture></div>
+      <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span>
+    </div>
   </div>
 </section>
 
-<!-- PHILOSOPHY -->
-<section class="block" id="philosophy">
+<section class="block bg-paper" id="philosophy">
   <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Our Philosophy</span>
-      <h2>What is functional performance health?</h2>
-      <p>A thoughtful blend of functional, traditional, and longevity medicine — drawing the most relevant parts of each into a plan that's genuinely yours. The goal is simple: to help you feel and perform at your best, through a deep understanding of your physiology and a clinician who knows you by name.</p>
+    <div class="philo-intro">
+      <div><span class="eyebrow">Our Philosophy</span><h2>Medicine that’s personalized. Not standardized.</h2></div>
+      <p>Your medical history, your physiology, your lifestyle, and your ambitions all inform the way we approach your health. With a deep understanding of what makes you unique, your clinician draws on the complementary strengths of functional, traditional, and longevity medicine to create a plan that’s genuinely yours. Because feeling better today and living better tomorrow should be part of the same plan.</p>
     </div>
     <div class="pillars">
-      <div class="pillar">
-        <div class="ico"><span></span></div>
-        <h3>Functional Medicine</h3>
-        <p>Root-cause understanding through advanced diagnostics and personalized protocols.</p>
-      </div>
-      <div class="pillar">
-        <div class="ico"><span></span></div>
-        <h3>Traditional Medicine</h3>
-        <p>Evidence-based clinical care, grounded in established medical practice.</p>
-      </div>
-      <div class="pillar">
-        <div class="ico"><span></span></div>
-        <h3>Longevity Medicine</h3>
-        <p>Proactive strategies focused on healthspan, vitality, and lasting energy.</p>
-      </div>
+      <div class="pillar c1"><div class="ph"><picture><source type="image/webp" srcset="assets/images/art/cell-sun.webp" /><img src="assets/images/art/cell-sun.jpg" alt="Abstract cell artwork" width="1100" height="1375" loading="lazy" decoding="async" /></picture></div><h3>Functional Medicine</h3><p>Focuses on getting to the root cause of health concerns rather than simply treating the symptoms. Through advanced diagnostics, we work to identify the underlying factors affecting your health and develop a personalized care plan to address them.</p></div>
+      <div class="pillar c2"><div class="ph"><picture><source type="image/webp" srcset="assets/images/art/cell-green.webp" /><img src="assets/images/art/cell-green.jpg" alt="Abstract cell artwork" width="1100" height="1375" loading="lazy" decoding="async" /></picture></div><h3>Traditional Medicine</h3><p>Also known as conventional medicine, traditional medicine draws on established medical science and evidence-based treatments to prevent, diagnose, and manage illness, as well as support your everyday health.</p></div>
+      <div class="pillar c3"><div class="ph"><picture><source type="image/webp" srcset="assets/images/art/cell-cluster.webp" /><img src="assets/images/art/cell-cluster.jpg" alt="Abstract cell artwork" width="1100" height="1375" loading="lazy" decoding="async" /></picture></div><h3>Longevity Medicine</h3><p>A proactive approach to extending both your lifespan (how long you live) and your healthspan (how long you live in good health). The goal is not simply to live longer, but to maintain your energy, vitality, and quality of life as you age.</p></div>
     </div>
-    <p class="quote">"Small, personal panels. One team that knows you. <span>No compromises on the care you receive.</span>"</p>
   </div>
 </section>
 
-<!-- MEMBERSHIP -->
-<section class="block alt" id="membership">
+<section class="block" id="founder">
   <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Membership</span>
-      <h2>Medicine, reimagined around your life</h2>
-      <p>This isn't traditional healthcare. It's a private, expert-led practice for people who want to feel their best — body and mind — over the long term. We act as your medical advisor, strategist, and primary clinician, helping you understand and care for every part of your health.</p>
-    </div>
-    <div class="member-grid">
-      <div class="member-card">
-        <a class="tag" href="pricing.html" style="text-decoration:none;">Plans from $99/month →</a>
-        <h3>Your seat at the table</h3>
-        <p>Your membership gives you access to a comprehensive analysis, a functional medicine consult, a longevity consult, a registered dietitian consultation, traditional primary care, and member pricing on supplements, labs, and more. We'll shape the right plan together — it starts with a short, relaxed conversation, and we take it from there.</p>
-        <a class="btn" href="https://book.contour.health/booking-page">I'm Interested</a>
-        <p class="note">How are we so affordable? Check out <a href="https://contour.health/blog/affordability.html" style="color:var(--peach-deep);font-weight:600;">the blog</a> for details!</p>
+    <div class="founder">
+      <div class="ph"><picture><source type="image/webp" srcset="assets/images/team/dr-obryan.webp" /><img src="assets/images/team/dr-obryan.jpg" alt="Dr. Ed O'Bryan, MD" width="800" height="801" loading="lazy" decoding="async" /></picture></div>
+      <div class="copy">
+        <span class="eyebrow">Meet Our Founder</span>
+        <h2>A career in medicine. A conviction about care.</h2>
+        <p>After decades of practicing medicine around the world, Dr. Ed O’Bryan has developed a simple conviction: exceptional healthcare should be deeply personal, grounded in clinical expertise, and accessible to more people. Contour is that conviction put into practice.</p>
+        <a class="btn warm" href="care-team.html#edward-obryan">Meet Dr. O’Bryan</a>
       </div>
-      <div class="member-card">
-        <h3 style="font-size:1.15rem; margin-bottom:18px;">What's available to you</h3>
-        <div class="svc-cols">
-          <ul>
-            <li>Direct clinician access</li>
-            <li>Care for existing conditions</li>
-            <li>Curated specialist referrals</li>
-            <li>Full scope of prescriptions</li>
-            <li>Personalized compounded prescriptions</li>
-            <li>ADHD management</li>
-            <li>Weight management (GLP-1s)</li>
-            <li>Hormone optimization</li>
-            <li>Cholesterol &amp; metabolic care</li>
-            <li>Telehealth access, anytime</li>
-            <li>GI Map stool testing</li>
-            <li>Custom lab panels</li>
-            <li>IgE food allergy testing</li>
-            <li>Functional health plan</li>
-            <li>Coaching sessions</li>
-            <li>At-home blood draw</li>
-            <li>Functional nutrition consult</li>
-            <li>Personalized exercise plan</li>
-          </ul>
-          <ul>
-            <li>VO₂ Max testing</li>
-            <li>DEXA body composition scan</li>
-            <li>Basal metabolic rate testing</li>
-            <li>Sweat &amp; longevity testing</li>
-            <li>Aging &amp; neuro-endocrine analysis</li>
-            <li>Advanced cancer screening</li>
-            <li>Advanced imaging</li>
-            <li>Advanced lab &amp; genetic testing</li>
-            <li>Longevity evaluations</li>
-            <li>Comprehensive metabolic profiling</li>
-            <li>Neurocognitive assessments</li>
-            <li>Cardiovascular risk analysis</li>
-            <li>Epigenetic age testing</li>
-            <li>Microbiome deep analysis</li>
-            <li>Organic Acids Test (OAT)</li>
-            <li>Supplement optimization</li>
-            <li>Member supplement pricing</li>
-          </ul>
+      <div class="art" aria-hidden="true"><picture><source type="image/webp" srcset="assets/images/art/cell-marine.webp" /><img src="assets/images/art/cell-marine.jpg" alt="Abstract cell artwork" width="1100" height="1100" loading="lazy" decoding="async" /></picture></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="membership">
+  <div class="wrap">
+    <div class="cmo">
+      <div>
+        <span class="eyebrow">Membership</span>
+        <h2>Everyone deserves their own Chief Medical Officer</h2>
+        <p>A trusted clinician who truly knows you, advocates for your best interests, and takes a proactive approach to your everyday and long-term health. That’s the role we play, serving as your medical advisor, strategist, and primary clinician, bringing expertise and advocacy to your everyday health and long-term wellbeing. Because exceptional healthcare shouldn’t be the exception.</p>
+        <a class="btn" href="pricing.html">See membership pricing</a>
+      </div>
+      <div class="ph"><picture><source type="image/webp" srcset="assets/images/people/friends-laughing.webp" /><img src="assets/images/people/friends-laughing.jpg" alt="Three friends laughing together outdoors" width="1200" height="800" loading="lazy" decoding="async" /></picture></div>
+    </div>
+    <div class="member-panel">
+      <div class="mp-intro">
+        <h2 style="font-size:clamp(1.7rem,3vw,2.4rem)">A membership that puts your health first</h2>
+        <div>
+        <p>Your membership gives you access to comprehensive health analysis, functional and longevity medicine consultations, nutritional expertise from a registered dietitian, traditional primary care, and preferred pricing on supplements, labs, and more.</p>
+        <p>Getting started is refreshingly simple. It begins with a conversation about you, your health, and what you hope to achieve. Together, we’ll determine which plan is the best fit for you.</p>
+        <a class="btn warm" href="https://book.contour.health/booking-page">I'm Interested</a>
+        <p class="note">How are we so affordable? Check out <a href="blog/affordability.html">the blog</a> for details!</p>
+        </div>
+      </div>
+      <div>
+        <h3>What’s available to you</h3>
+        <div class="svc-grid">
+          <div class="svc"><h3>Primary Care &amp; Clinician Access</h3><ul><li>Direct clinician access</li><li>Care for existing conditions</li><li>Curated specialist referrals</li><li>Full scope of prescriptions</li><li>Personalized compounded prescriptions</li><li>ADHD management</li><li>Telehealth access</li></ul></div>
+          <div class="svc"><h3>Metabolic &amp; Hormonal Health</h3><ul><li>Weight management (GLP-1s)</li><li>Hormone optimization</li><li>Cholesterol &amp; metabolic care</li><li>Comprehensive metabolic profiling</li></ul></div>
+          <div class="svc"><h3>Advanced Diagnostics &amp; Screening</h3><ul><li>Custom lab panels</li><li>At-home blood draw</li><li>Advanced cancer screening</li><li>Advanced imaging</li><li>Advanced lab &amp; genetic testing</li><li>Cardiovascular risk analysis</li></ul></div>
+          <div class="svc"><h3>Gut Health &amp; Functional Medicine</h3><ul><li>GI-MAP stool testing</li><li>IgE food allergy testing</li><li>Functional health plan</li><li>Microbiome deep analysis</li><li>Organic Acids Test (OAT)</li></ul></div>
+          <div class="svc"><h3>Performance &amp; Longevity</h3><ul><li>VO₂ Max testing</li><li>DEXA body composition scan</li><li>Basal metabolic rate testing</li><li>Sweat &amp; longevity testing</li><li>Aging &amp; neuroendocrine analysis</li><li>Longevity evaluations</li><li>Neurocognitive assessments</li><li>Epigenetic age testing</li></ul></div>
+          <div class="svc"><h3>Nutrition &amp; Lifestyle</h3><ul><li>Coaching sessions</li><li>Functional nutrition consult</li><li>Personalized exercise plan</li><li>Supplement optimization</li><li>Member supplement pricing</li></ul></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-
-<!-- BLOG -->
-<section class="block alt" id="blog">
+<section class="block bg-cellulose" id="how-it-works">
   <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">The Journal</span>
-      <h2>Ideas worth your attention</h2>
-      <p>Perspectives on functional performance health, longevity, and a smarter, gentler approach to health — from Dr. O'Bryan.</p>
+    <div class="how-head">
+      <div class="section-head" style="margin:0"><span class="eyebrow">How It Works</span><h2>Better care begins with a conversation.</h2><p>We’ve made getting started as simple as possible. Here’s what you can expect.</p></div>
+      <div class="ph" aria-hidden="true"><picture><source type="image/webp" srcset="assets/images/art/cell-fruit.webp" /><img src="assets/images/art/cell-fruit.jpg" alt="Abstract cell artwork" width="1100" height="1375" loading="lazy" decoding="async" /></picture></div>
     </div>
-    <div class="posts">
-      <a class="post" href="https://contour.health/blog/affordability.html">
-        <div class="cat">Affordability</div>
-        <h3>How we keep your care affordable</h3>
-        <p>No middle-men, no expensive-pathway traps, and transparent, Cost-Plus-style pricing on prescriptions — three reasons great care doesn't have to cost a fortune.</p>
-        <span class="more">Read more →</span>
-      </a>
-      <a class="post" href="https://contour.health/blog/functional-medicine.html">
-        <div class="cat">Functional Medicine</div>
-        <h3>What is functional medicine?</h3>
-        <p>A root-cause approach to understanding your health — how it works, how it differs from conventional care, and who benefits most.</p>
-        <span class="more">Read more →</span>
-      </a>
-      <a class="post" href="https://contour.health/blog/longevity-medicine.html">
-        <div class="cat">Longevity Medicine</div>
-        <h3>Why healthspan matters more than lifespan</h3>
-        <p>What longevity medicine actually is, the science behind proactive optimization, and why starting early makes all the difference.</p>
-        <span class="more">Read more →</span>
-      </a>
-      <a class="post" href="https://contour.health/blog/who-is-this-for.html">
-        <div class="cat">Membership</div>
-        <h3>Who is this membership right for?</h3>
-        <p>Three kinds of people this practice was built for — and how to know if a functional performance health membership fits your goals.</p>
-        <span class="more">Read more →</span>
-      </a>
-      <a class="post" href="https://contour.health/blog/retainer-model.html">
-        <div class="cat">Concierge Medicine</div>
-        <h3>A retainer model for your health</h3>
-        <p>Why a monthly retainer gives you the access, oversight, and strategic care traditional medicine can't — and how it works.</p>
-        <span class="more">Read more →</span>
-      </a>
-      <a class="post" href="https://contour.health/blog/how-it-works.html">
-        <div class="cat">Getting Started</div>
-        <h3>How it works</h3>
-        <p>From a complimentary discovery call to an in-depth consultation and ongoing membership — exactly how to begin with Contour.</p>
-        <span class="more">Read more →</span>
-      </a>
+    <div class="steps">
+      <div class="step"><span class="num">1</span><h3>Discovery Call</h3><p>Get to know Contour. During your complimentary discovery call, we’ll discuss your health goals, answer your questions, and help you determine which membership is right for you.</p></div>
+      <div class="step"><span class="num">2</span><h3>Onboarding</h3><p>We’ll walk you through the onboarding process, gather your medical history, and get you acquainted with the practice, setting the foundation for a more personalized approach to your care.</p></div>
+      <div class="step"><span class="num">3</span><h3>Initial Consultation</h3><p>Meet with your clinician for an in-depth conversation about your health, lifestyle, and ambitions. Together, you’ll begin shaping a personalized care plan that draws on the strengths of functional, traditional, and longevity medicine.</p></div>
+      <div class="step"><span class="num">4</span><h3>Ongoing Care</h3><p>Experience a more personal approach to medicine, with direct clinician access, ongoing guidance, and a care plan that evolves with you.</p></div>
+    </div>
+    <div class="how-cta">
+      <a class="btn" href="https://book.contour.health/booking-page">Schedule Your Complimentary Discovery Call</a>
+      <p>No pressure. No obligation. Just a conversation.</p>
     </div>
   </div>
 </section>
 
-<!-- COVERAGE MAP -->
+<section class="block" id="faq">
+  <div class="wrap faq-split">
+    <div>
+      <div class="section-head"><span class="eyebrow">FAQ</span><h2>Frequently Asked Questions</h2><p>From understanding the science behind our approach to exploring membership and accessing care, we’re here to make the complex clearer.</p><a class="btn" href="faq.html">See all questions</a></div>
+    </div>
+    <div class="faq-list">
+      <details class="faq"><summary>What is Contour Health?</summary><div class="a"><p>Contour is a membership-based, clinician-led medical practice that brings functional, traditional, and longevity medicine together into one deeply personal approach to health. We keep our practice intentionally small to give your clinician the time, perspective, and freedom to care for you as an individual. Think of it as having your own Chief Medical Officer, with a trusted clinical team invested in your everyday health and long-term wellbeing.</p></div></details>
+      <details class="faq"><summary>How much does a Contour membership cost?</summary><div class="a"><p>We offer two membership options:</p><ul><li><strong>Core Membership ($99/month):</strong> Personalized functional, traditional, and longevity care led by one of our dedicated nurse practitioners or physician assistants.</li><li><strong>Core MD Membership ($249/month):</strong> Physician-led care with expanded consultation services, direct same-day access, and additional support for your long-term health.</li></ul><p>Both memberships are designed to give you a more personal, integrated approach to your healthcare.</p></div></details>
+      <details class="faq"><summary>Do I need to live near a Contour clinic to become a member?</summary><div class="a"><p>No. Contour is a hybrid medical practice offering virtual care across 45 states, as well as in-person appointments at our physical clinic locations. Our team can help confirm whether virtual care is available in your state.</p></div></details>
+      <details class="faq"><summary>Do I need a Contour membership to access metabolic services?</summary><div class="a"><p>No. Our metabolic weight management program is available to both members and non-members. Contour members may benefit from additional savings on metabolic medications and services.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="block bg-nectar" id="blog">
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">Blog</span><h2>The Blog</h2><p>Get a closer look at where we believe healthcare falls short and the ideas driving us to make it better. Dr. O’Bryan and our team share the expertise, insights, and answers you need to make more informed decisions about your health and your care.</p></div>
+    <div class="posts">
+      <a class="post-card" href="blog/affordability.html"><div class="ph"><picture><source type="image/webp" srcset="assets/images/people/friends-beach.webp" /><img src="assets/images/people/friends-beach.jpg" alt="Friends laughing together on a sunny beach" width="1200" height="800" loading="lazy" decoding="async" /></picture></div><div class="body"><div class="cat">Affordability</div><h3>How We Keep Your Care Affordable</h3><p>Why has exceptional healthcare become so expensive? Dr. O’Bryan explores the industry practices driving up the cost of care and the decisions we’ve made at Contour to do things differently.</p><span class="more">Read more →</span></div></a>
+      <a class="post-card" href="blog/functional-medicine.html"><div class="ph"><picture><source type="image/webp" srcset="assets/images/people/embrace.webp" /><img src="assets/images/people/embrace.jpg" alt="Two people sharing a warm embrace" width="1200" height="800" loading="lazy" decoding="async" /></picture></div><div class="body"><div class="cat">Functional Medicine</div><h3>What Is Functional Medicine? A Root-Cause Approach to Better Health</h3><p>What changes when we give clinicians the time and tools to look beyond symptoms? Dr. O’Bryan explores the role of functional medicine and why it belongs within a more integrated approach to healthcare.</p><span class="more">Read more →</span></div></a>
+      <a class="post-card" href="blog/longevity-medicine.html"><div class="ph"><picture><source type="image/webp" srcset="assets/images/people/man-stretching.webp" /><img src="assets/images/people/man-stretching.jpg" alt="Man stretching outdoors in a park" width="1200" height="818" loading="lazy" decoding="async" /></picture></div><div class="body"><div class="cat">Longevity Medicine</div><h3>Why Healthspan Matters More Than Lifespan</h3><p>Living longer is only part of the equation. Dr. O’Bryan explores the distinction between lifespan and healthspan, the science of healthy aging, and why the decisions we make today matter for the decades ahead.</p><span class="more">Read more →</span></div></a>
+      <a class="post-card" href="blog/retainer-model.html"><div class="ph"><picture><source type="image/webp" srcset="assets/images/people/man-sweater.webp" /><img src="assets/images/people/man-sweater.jpg" alt="Smiling man in a colorful knit sweater" width="1200" height="800" loading="lazy" decoding="async" /></picture></div><div class="body"><div class="cat">Concierge Medicine</div><h3>A Retainer Model for Your Health</h3><p>What if we approached our personal health with the same intention, expertise, and strategic oversight that organizations bring to their most important decisions? Dr. O’Bryan makes the case for having your own Chief Medical Officer and explains why this caliber of care shouldn’t be reserved for a select few.</p><span class="more">Read more →</span></div></a>
+    </div>
+    <p style="margin-top:32px"><a class="text-link" href="blog/index.html">Visit the blog →</a></p>
+  </div>
+</section>
+
 <section class="block" id="coverage">
   <div class="wrap">
-    <div class="section-head" style="text-align:center; margin-left:auto; margin-right:auto;">
-      <span class="eyebrow">Where We Care</span>
-      <h2>Caring for patients across the country</h2>
-    </div>
-    <div class="map-legend">
-      <span class="item"><span class="sw" style="background:#F6B6A6; border:0.5px solid #EE7A5F;"></span> Taking patients (45 states)</span>
-      <span class="item"><span class="sw" style="background:#E7DFD2; border:0.5px solid #CFC6B5;"></span> Coming soon</span>
-      <span class="item"><span class="star">&#9733;</span> Our clinics</span>
-    </div>
+    <div class="section-head"><span class="eyebrow">Where We Care</span><h2>Caring for patients across the country</h2></div>
     <div class="coverage-grid">
-      <div id="coverage-map" class="map-wrap"></div>
+      <div>
+        <div class="map-legend">
+          <span><span class="sw" style="background:#FF9B88"></span>Taking patients (45 states)</span>
+          <span><span class="sw" style="background:#E9D6B4"></span>Coming soon</span>
+          <span><span class="sw" style="background:#E2445F"></span>Our clinics</span>
+        </div>
+        <div id="coverage-map" class="map-wrap"></div>
+      </div>
       <ul class="loc-list" aria-label="Contour Health clinic locations">
-        <li>
-          <h3>Contour Health Mt. Pleasant</h3>
-          <address>728 South Shelmore Blvd #102<br />Mt. Pleasant, SC 29464</address>
-        </li>
-        <li>
-          <h3>Contour Health Nashville</h3>
-          <address>4017 Hillsboro Pike Suite 418<br />Nashville, TN 37215</address>
-        </li>
-        <li>
-          <h3>Contour Health Port Royal</h3>
-          <address>2206 Mossy Oaks Road, Port Royal, SC 29935</address>
-          <div class="loc-note">With Dorri Miller, NP</div>
-        </li>
+        <li><h3>Contour Health Mt. Pleasant</h3><address>728 South Shelmore Blvd #102<br />Mt. Pleasant, SC 29464</address></li>
+        <li><h3>Contour Health Nashville</h3><address>4017 Hillsboro Pike Suite 418<br />Nashville, TN 37215</address></li>
+        <li><h3>Contour Health Port Royal</h3><address>2206 Mossy Oaks Road<br />Port Royal, SC 29935</address><div class="loc-note">With Dorri Miller, NP</div></li>
         <li class="loc-foot">All locations are by appointment only.</li>
       </ul>
     </div>
@@ -549,36 +260,68 @@
   </div>
 </section>
 
-<!-- CTA -->
-<section class="block" id="inquire">
+<section class="block tight" id="inquire">
   <div class="wrap">
-    <div class="cta-block">
-      <div class="c-arc c1"></div>
-      <div class="c-arc c2"></div>
-      <h2>Ready for a more personal kind of care?</h2>
-      <p>Membership is limited, by design. If you'd like to work with a team that values depth over volume, we'd love to hear from you.</p>
+    <div class="inquire">
+      <div>
+        <span class="eyebrow">Get in touch</span>
+        <h2>Ready for a more personal kind of care?</h2>
+        <p>Membership is limited, by design. If you'd like to work with a team that values depth over volume, we'd love to hear from you.</p>
+        <p>More information? Email <a href="mailto:admin@contour.health">admin@contour.health</a></p>
+        <div class="art" aria-hidden="true"><picture><source type="image/webp" srcset="assets/images/art/cell-bloom.webp" /><img src="assets/images/art/cell-bloom.jpg" alt="Abstract cell artwork" width="1100" height="1375" loading="lazy" decoding="async" /></picture></div>
+      </div>
       <div class="form-card">
         <div class="ghl-form-wrap" style="width:100%;min-height:964px;">
           <iframe src="https://api.leadconnectorhq.com/widget/form/4zgWSlD8bhbtdEpixwCi" style="width:100%;height:964px;border:none;border-radius:8px" id="inline-4zgWSlD8bhbtdEpixwCi" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-trigger-value="" data-activation-type="alwaysActivated" data-activation-value="" data-deactivation-type="neverDeactivate" data-deactivation-value="" data-form-name="Proper Website Form " data-height="964" data-layout-iframe-id="inline-4zgWSlD8bhbtdEpixwCi" data-form-id="4zgWSlD8bhbtdEpixwCi" data-cookie-consent="true" data-cookie-consent-provider="auto" title="Proper Website Form "></iframe>
         </div>
         <script src="https://link.msgsndr.com/js/form_embed.js"></script>
       </div>
-      <p class="cta-more" style="margin-top:1.1rem;font-size:.95rem;">More information? Email <a href="mailto:admin@contour.health">admin@contour.health</a></p>
     </div>
   </div>
 </section>
-
-<footer>
-  <div class="wrap f-inner">
-    <div class="brand"><span class="mark"></span> Contour Health</div>
-    <div class="legal">
-      © 2026 Contour Health. All rights reserved.<br />
-      <a href="/privacy-policy/">Privacy Policy</a> &middot; <a href="/terms-conditions/">Terms &amp; Conditions</a><br />
-      4017 Hillsboro Pike Suite 418, Nashville, TN 37215<br />
-      This site does not provide medical advice. Please consult your clinician for personalized recommendations.
+</main>
+<footer class="ch-footer">
+  <div class="wrap">
+    <div class="f-top">
+      <div class="f-brand">
+        <img src="assets/logos/contour-logo-white.png" alt="Contour Health" width="185" height="32" loading="lazy" />
+        <p>A membership-based, clinician-led practice bringing functional, traditional, and longevity medicine together into one deeply personal approach to health.</p>
+        <a class="btn warm" href="https://book.contour.health/booking-page">I'm Interested</a>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html#philosophy">Philosophy</a></li>
+          <li><a href="index.html#membership">Membership</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="metabolic.html">Metabolic Health</a></li>
+          <li><a href="care-team.html">Care Team</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="blog/index.html">Blog</a></li>
+          <li><a href="https://us.fullscript.com/s/eobryan/shop" target="_blank" rel="noopener">Shop</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:admin@contour.health">admin@contour.health</a></li>
+          <li><a href="https://book.contour.health/booking-page">Book a discovery call</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Clinics</h4>
+        <address><strong>Mount Pleasant, SC</strong>728 South Shelmore Blvd., Suite 102<br />Mount Pleasant, SC 29464</address>
+        <address><strong>Nashville, TN</strong>4017 Hillsboro Pike, Suite 418<br />Nashville, TN 37215</address>
+        <address><strong>Port Royal, SC</strong>2206 Mossy Oaks Road<br />Port Royal, SC 29935</address>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 Contour Health. All rights reserved. &middot; <a href="privacy-policy.html">Privacy Policy</a> &middot; <a href="terms-conditions.html">Terms &amp; Conditions</a></span>
+      <span>This site does not provide medical advice. Please consult your clinician for personalized recommendations.</span>
     </div>
   </div>
 </footer>
+<script src="assets/js/contour.js"></script>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
@@ -600,44 +343,21 @@
     var feats = topojson.feature(us, us.objects.states).features;
     svg.append('g').selectAll('path').data(feats).join('path')
       .attr('d', path)
-      .attr('fill', function (d) { return NOT_SERVING[d.properties.name] ? '#E7DFD2' : '#F6B6A6'; })
-      .attr('stroke', '#FBF8F3').attr('stroke-width', 1);
+      .attr('fill', function (d) { return NOT_SERVING[d.properties.name] ? '#E9D6B4' : '#FF9B88'; })
+      .attr('stroke', '#FFF7E9').attr('stroke-width', 1);
     var star = d3.symbol().type(d3.symbolStar).size(240);
     var g = svg.append('g');
     clinics.forEach(function (c) {
       var p = proj(c.coords); if (!p) return;
       g.append('circle').attr('cx',p[0]).attr('cy',p[1]).attr('r',9).attr('fill','#fff').attr('opacity',0.92);
       g.append('path').attr('d', star).attr('transform','translate('+p[0]+','+p[1]+')')
-        .attr('fill','#E85A7A').attr('stroke','#7A2E4A').attr('stroke-width',0.75);
+        .attr('fill','#E2445F').attr('stroke','#2D2926').attr('stroke-width',0.75);
       g.append('text').attr('x',p[0]+c.dx).attr('y',p[1]+c.dy).attr('text-anchor',c.anchor)
-        .attr('font-family',"'Outfit',sans-serif").attr('font-size','15px').attr('font-weight','500')
-        .attr('fill','#2A2724').attr('stroke','#FBF8F3').attr('stroke-width','3').attr('paint-order','stroke')
+        .attr('font-family',"'MADEOkineSans-Regular',sans-serif").attr('font-size','15px')
+        .attr('fill','#2D2926').attr('stroke','#FFF7E9').attr('stroke-width','3').attr('paint-order','stroke')
         .text(c.name);
     });
   });
-})();
-</script>
-
-<script>
-(function(){
-  var sel='#philosophy .section-head, .pillar, .quote, #membership .section-head, .member-card, #blog .section-head, .post, #coverage .section-head, .map-wrap, .loc-list, .coverage-statement, .coverage-sub, .cta-block';
-  var targets=[].slice.call(document.querySelectorAll(sel));
-  targets.forEach(function(el){el.classList.add('ctr-reveal');});
-  ['.pillars .pillar','.posts .post'].forEach(function(g){[].slice.call(document.querySelectorAll(g)).forEach(function(el,i){el.style.transitionDelay=(i*0.09)+'s';});});
-  if(!('IntersectionObserver' in window)){targets.forEach(function(el){el.classList.add('ctr-in');});return;}
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ctr-in');io.unobserve(e.target);}});},{threshold:0.12, rootMargin:'0px 0px -8% 0px'});
-  targets.forEach(function(el){io.observe(el);});
-})();
-</script>
-
-<script>
-(function(){
-  var t=document.querySelector(".nav-toggle"), links=document.querySelector(".nav-links");
-  if(!t||!links)return;
-  function set(o){t.classList.toggle("open",o);links.classList.toggle("open",o);t.setAttribute("aria-expanded",o?"true":"false");t.setAttribute("aria-label",o?"Close menu":"Open menu");}
-  t.addEventListener("click",function(){set(!links.classList.contains("open"));});
-  links.addEventListener("click",function(e){if(e.target.tagName==="A")set(false);});
-  document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false);});
 })();
 </script>
 </body>

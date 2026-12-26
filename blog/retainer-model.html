@@ -14,10 +14,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>A Retainer Model for Your Health | Contour Health</title>
 <meta name="description" content="Your health is your most valuable asset. Learn why a monthly retainer model gives you the access, oversight, and strategic care that traditional medicine can&#x27;t provide." />
-<meta name="theme-color" content="#F5F2EC" />
+<meta name="theme-color" content="#FAEDD5" />
 <link rel="canonical" href="https://contour.health/blog/retainer-model.html" />
-<link rel="icon" type="image/png" href="/favicon.png" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="icon" type="image/png" href="../favicon.png" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
 <meta property="og:type" content="article" />
 <meta property="og:title" content="A Retainer Model for Your Health" />
 <meta property="og:description" content="Your health is your most valuable asset. Learn why a monthly retainer model gives you the access, oversight, and strategic care that traditional medicine can&#x27;t provide." />
@@ -68,8 +68,8 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Journal",
-          "item": "https://contour.health/#blog"
+          "name": "Blog",
+          "item": "https://contour.health/blog/"
         },
         {
           "@type": "ListItem",
@@ -81,120 +81,49 @@
     }
   ]
 }</script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-<style>
-  :root {
-    --paper:#F5F2EC; --paper-2:#EFE9DF; --card:#FFFFFF;
-    --ink:#2A2724; --ink-soft:#5F584F; --ink-mute:#8C847A;
-    --peach:#F6B6A6; --peach-deep:#EE7A5F; --coral:#F26B4E; --citron:#E4E625;
-    --line:#E3DCCF; --radius:22px; --radius-lg:34px;
-  }
-  * { box-sizing:border-box; margin:0; padding:0; }
-  html { scroll-behavior:smooth; }
-  body {
-    font-family:'Outfit',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
-    color:var(--ink); background-color:var(--paper);
-    background-image:
-      radial-gradient(circle at 12% 4%, rgba(246,182,166,0.14), transparent 24%),
-      radial-gradient(circle at 90% 2%, rgba(228,230,37,0.08), transparent 20%),
-      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
-    line-height:1.65; -webkit-font-smoothing:antialiased;
-  }
-  .wrap { max-width:1120px; margin:0 auto; padding:0 28px; }
-  a { color:var(--peach-deep); text-decoration:none; }
-  a:hover { text-decoration:underline; }
-  .eyebrow { font-size:0.74rem; text-transform:uppercase; letter-spacing:0.22em; font-weight:600; color:var(--peach-deep); }
-
-  header { position:sticky; top:0; z-index:50; background:rgba(245,242,236,0.82); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
-  nav { display:flex; align-items:center; justify-content:space-between; height:72px; }
-  .brand { display:flex; align-items:center; gap:12px; font-weight:600; font-size:1.18rem; letter-spacing:0.02em; color:var(--ink); }
-  .brand:hover { text-decoration:none; }
-  .brand .mark { width:30px; height:30px; border-radius:50%; background:var(--peach); position:relative; flex:none; box-shadow:inset 0 0 0 5px var(--coral); }
-  .brand .mark::after { content:""; position:absolute; right:-4px; top:6px; width:14px; height:14px; border-radius:50%; background:var(--citron); }
-  .nav-links { display:flex; gap:30px; align-items:center; }
-  .nav-links a { font-size:0.93rem; color:var(--ink-soft); }
-  .nav-links a:hover { color:var(--ink); text-decoration:none; }
-  .nav-toggle { display:none; background:var(--card); border:1px solid var(--line); border-radius:12px; width:44px; height:44px; cursor:pointer; padding:0 11px; flex-direction:column; justify-content:center; gap:5px; align-items:stretch; }
-  .nav-toggle span { display:block; height:2px; background:var(--ink); border-radius:2px; transition:transform .25s ease, opacity .2s ease; }
-  .nav-toggle.open span:nth-child(1){ transform:translateY(7px) rotate(45deg); }
-  .nav-toggle.open span:nth-child(2){ opacity:0; }
-  .nav-toggle.open span:nth-child(3){ transform:translateY(-7px) rotate(-45deg); }
-  .btn { display:inline-block; background:var(--coral); color:#fff !important; padding:13px 26px; border-radius:999px; font-weight:600; font-size:0.95rem; transition:transform .15s,background .2s; box-shadow:0 8px 20px -8px rgba(242,107,78,0.6); }
-  .btn:hover { background:var(--peach-deep); transform:translateY(-1px); text-decoration:none; }
-
-  .post-hero { position:relative; overflow:hidden; padding:72px 0 26px; }
-  .post-hero .arc { position:absolute; border-radius:50%; pointer-events:none; }
-  .post-hero .h1 { width:340px; height:340px; background:var(--peach); opacity:0.4; left:-150px; top:-90px; }
-  .post-hero .h2 { width:120px; height:120px; background:var(--citron); opacity:0.55; left:90px; top:30px; mix-blend-mode:multiply; }
-  .post-hero .inner { position:relative; z-index:2; max-width:760px; margin:0 auto; }
-  .post-hero h1 { font-size:clamp(2rem,4.4vw,3rem); font-weight:600; line-height:1.14; letter-spacing:-0.01em; margin:16px 0 18px; }
-  .byline { color:var(--ink-mute); font-size:0.95rem; }
-  .back { display:inline-block; margin-bottom:8px; font-size:0.9rem; font-weight:500; }
-
-  article.post-body { max-width:760px; margin:0 auto; padding:14px 0 40px; }
-  article.post-body p { font-size:1.075rem; color:var(--ink-soft); margin:0 0 22px; }
-  article.post-body h2 { font-size:1.6rem; font-weight:600; letter-spacing:-0.01em; margin:46px 0 14px; color:var(--ink); }
-  article.post-body h3 { font-size:1.2rem; font-weight:600; margin:30px 0 10px; color:var(--ink); }
-  article.post-body ul { list-style:none; margin:0 0 24px; padding:0; }
-  article.post-body li { position:relative; padding:8px 0 8px 26px; font-size:1.04rem; color:var(--ink-soft); border-bottom:1px solid var(--line); }
-  article.post-body li::before { content:""; position:absolute; left:0; top:17px; width:9px; height:9px; border-radius:50%; background:var(--peach); }
-  article.post-body strong { color:var(--ink); font-weight:600; }
-  article.post-body a { font-weight:500; }
-
-  .cta-block { position:relative; overflow:hidden; background:var(--ink); color:var(--paper); border-radius:var(--radius-lg); padding:60px 48px; text-align:center; margin:30px auto 0; max-width:760px; }
-  .cta-block .c-arc { position:absolute; border-radius:50%; }
-  .cta-block .c1 { width:280px; height:280px; background:var(--peach-deep); opacity:0.35; left:-90px; bottom:-120px; }
-  .cta-block .c2 { width:160px; height:160px; background:var(--citron); opacity:0.5; right:-40px; top:-60px; mix-blend-mode:screen; }
-  .cta-block h2 { font-size:clamp(1.5rem,3vw,2rem); margin-bottom:22px; position:relative; z-index:1; color:#fff; }
-  .cta-block .btn { position:relative; z-index:1; }
-
-  footer { padding:52px 0 46px; border-top:1px solid var(--line); margin-top:80px; }
-  footer .f-inner { display:flex; justify-content:space-between; flex-wrap:wrap; gap:20px; align-items:center; }
-  footer .legal { font-size:0.82rem; color:var(--ink-mute); max-width:520px; }
-  footer .legal a { color: inherit; text-decoration: underline; }
-
-  @media (max-width:880px) { .nav-toggle { display:inline-flex; }
-    .nav-links { display:flex; position:absolute; top:72px; left:0; right:0; flex-direction:column; align-items:stretch; gap:0; background:rgba(245,242,236,0.98); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); padding:8px 28px 20px; transform:translateY(-12px); opacity:0; pointer-events:none; transition:opacity .22s ease, transform .22s ease; box-shadow:0 20px 32px -24px rgba(42,39,36,0.45); }
-    .nav-links.open { transform:none; opacity:1; pointer-events:auto; }
-    .nav-links a { padding:14px 2px; font-size:1.05rem; color:var(--ink); border-bottom:1px solid var(--line); }
-    .nav-links a.btn { margin-top:16px; text-align:center; border-bottom:none; color:#fff; } .cta-block { padding:48px 26px; } }
-</style>
+<link rel="preload" href="../assets/fonts/made-okine-sans-regular.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="../assets/fonts/zt-nature-regular.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../assets/fonts/made-okine-sans-regular.css" />
+<link rel="stylesheet" href="../assets/fonts/made-okine-sans-medium.css" />
+<link rel="stylesheet" href="../assets/fonts/zt-nature-regular.css" />
+<link rel="stylesheet" href="../assets/css/contour.css" />
 </head>
+
 <body>
-<header>
+<a class="skip" href="#main">Skip to content</a>
+<header class="ch-header">
   <div class="wrap">
-    <nav>
-      <a class="brand" href="https://contour.health/"><span class="mark"></span> Contour</a>
-      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
-      <div class="nav-links">
-        <a href="https://contour.health/#philosophy">Philosophy</a>
-        <a href="https://contour.health/#membership">Membership</a>
-        <a href="https://contour.health/pricing.html">Pricing</a>
-        <a href="https://contour.health/care-team.html">Care Team</a>
-        <a href="https://contour.health/#blog">Journal</a>
+    <nav class="ch-nav" aria-label="Main">
+      <a class="ch-brand" href="../index.html"><img src="../assets/logos/contour-logo.png" alt="Contour Health" width="173" height="30" /></a>
+      <button class="ch-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="ch-links"><span></span><span></span><span></span></button>
+      <div class="ch-links" id="ch-links">
+        <a href="../index.html#philosophy">Philosophy</a>
+        <a href="../index.html#membership">Membership</a>
+        <a href="../pricing.html">Pricing</a>
+        <a href="../metabolic.html">Metabolic</a>
+        <a href="../care-team.html">Care Team</a>
+        <a href="../faq.html">FAQ</a>
+        <a href="../blog/index.html" aria-current="page">Blog</a>
         <a href="https://us.fullscript.com/s/eobryan/shop" target="_blank" rel="noopener">Shop</a>
-        <a class="btn" href="https://book.contour.health/booking-page">Start a Conversation</a>
+        <a class="btn warm" href="https://book.contour.health/booking-page">I'm Interested</a>
       </div>
     </nav>
   </div>
 </header>
 
+<main id="main">
 <section class="post-hero">
-  <div class="arc h1"></div>
-  <div class="arc h2"></div>
   <div class="wrap">
     <div class="inner">
-      <a class="back" href="https://contour.health/#blog">← The Journal</a>
+      <a class="back" href="index.html">← The Blog</a>
       <div class="eyebrow">Concierge Medicine</div>
       <h1>A Retainer Model for Your Health</h1>
       <div class="byline">Dr. Ed O'Bryan · April 7, 2026 · 6 min read</div>
     </div>
+    <div class="post-cover"><picture><source type="image/webp" srcset="../assets/images/people/man-sweater.webp" /><img src="../assets/images/people/man-sweater.jpg" alt="Smiling man in a colorful knit sweater" width="1200" height="800" fetchpriority="high" decoding="async" /></picture></div>
   </div>
 </section>
-
-<div class="wrap">
+<div class="wrap post-wrap">
   <article class="post-body">
         <p>Your health is your most valuable asset. Like any high-value asset, it deserves:</p>
         <ul><li>Ongoing oversight</li><li>Thoughtful, strategic decision-making</li><li>Direct access when you need it</li></ul>
@@ -217,36 +146,54 @@
         <p>We focus on optimization, prevention, and personalized oversight — the areas where traditional systems often fall short.</p>
         <p>This is a different kind of care than you may be used to — and that's the point.</p>
   </article>
-
   <div class="cta-block">
-    <div class="c-arc c1"></div>
-    <div class="c-arc c2"></div>
     <h2>Ready to experience healthcare built around you?</h2>
     <a class="btn" href="https://book.contour.health/booking-page">Request an Invitation</a>
   </div>
 </div>
-
-<footer>
-  <div class="wrap f-inner">
-    <a class="brand" href="https://contour.health/"><span class="mark"></span> Contour Health</a>
-    <div class="legal">
-      &copy; 2026 Contour Health. All rights reserved.<br />
-      <a href="/privacy-policy/">Privacy Policy</a> &middot; <a href="/terms-conditions/">Terms &amp; Conditions</a><br />
-      4017 Hillsboro Pike Suite 418, Nashville, TN 37215<br />
-      This site does not provide medical advice. Please consult your clinician for personalized recommendations.
+</main>
+<footer class="ch-footer">
+  <div class="wrap">
+    <div class="f-top">
+      <div class="f-brand">
+        <img src="../assets/logos/contour-logo-white.png" alt="Contour Health" width="185" height="32" loading="lazy" />
+        <p>A membership-based, clinician-led practice bringing functional, traditional, and longevity medicine together into one deeply personal approach to health.</p>
+        <a class="btn warm" href="https://book.contour.health/booking-page">I'm Interested</a>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="../index.html#philosophy">Philosophy</a></li>
+          <li><a href="../index.html#membership">Membership</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
+          <li><a href="../metabolic.html">Metabolic Health</a></li>
+          <li><a href="../care-team.html">Care Team</a></li>
+          <li><a href="../faq.html">FAQ</a></li>
+          <li><a href="../blog/index.html">Blog</a></li>
+          <li><a href="https://us.fullscript.com/s/eobryan/shop" target="_blank" rel="noopener">Shop</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:admin@contour.health">admin@contour.health</a></li>
+          <li><a href="https://book.contour.health/booking-page">Book a discovery call</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Clinics</h4>
+        <address><strong>Mount Pleasant, SC</strong>728 South Shelmore Blvd., Suite 102<br />Mount Pleasant, SC 29464</address>
+        <address><strong>Nashville, TN</strong>4017 Hillsboro Pike, Suite 418<br />Nashville, TN 37215</address>
+        <address><strong>Port Royal, SC</strong>2206 Mossy Oaks Road<br />Port Royal, SC 29935</address>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 Contour Health. All rights reserved. &middot; <a href="../privacy-policy.html">Privacy Policy</a> &middot; <a href="../terms-conditions.html">Terms &amp; Conditions</a></span>
+      <span>This site does not provide medical advice. Please consult your clinician for personalized recommendations.</span>
     </div>
   </div>
 </footer>
+<script src="../assets/js/contour.js"></script>
 
-<script>
-(function(){
-  var t=document.querySelector(".nav-toggle"), links=document.querySelector(".nav-links");
-  if(!t||!links)return;
-  function set(o){t.classList.toggle("open",o);links.classList.toggle("open",o);t.setAttribute("aria-expanded",o?"true":"false");t.setAttribute("aria-label",o?"Close menu":"Open menu");}
-  t.addEventListener("click",function(){set(!links.classList.contains("open"));});
-  links.addEventListener("click",function(e){if(e.target.tagName==="A")set(false);});
-  document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false);});
-})();
-</script>
 </body>
 </html>
